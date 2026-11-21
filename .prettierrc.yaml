@@ -1,0 +1,4 @@
+# proseWrap stays at preserve. "always" joins a GitHub alert marker such as
+# `> [!NOTE]` onto the next line, which stops it rendering as a callout.
+printWidth: 100
+proseWrap: preserve

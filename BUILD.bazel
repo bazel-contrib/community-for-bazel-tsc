@@ -1,0 +1,52 @@
+load("@aspect_rules_js//js:defs.bzl", "js_library")
+load("@aspect_rules_lint//format:defs.bzl", "format_test")
+load("@npm//:defs.bzl", "npm_link_all_packages")
+load("//tools/lint:linters.bzl", "vale_test")
+
+npm_link_all_packages(name = "node_modules")
+
+exports_files(
+    [".vale.ini"],
+    visibility = ["//tools:__subpackages__"],
+)
+
+js_library(
+    name = "prettierrc",
+    srcs = [".prettierrc.yaml"],
+    visibility = ["//tools:__subpackages__"],
+)
+
+alias(
+    name = "format",
+    actual = "//tools/format:format",
+)
+
+# The Markdown files Vale lints. The tag lets the Vale aspect find them.
+# CHARTER.md is a word-for-word copy of a signed legal charter. We cannot
+# reword it, so Vale skips it.
+filegroup(
+    name = "markdown",
+    srcs = glob(
+        ["**/*.md"],
+        exclude = ["CHARTER.md"],
+    ),
+    tags = ["markdown"],
+)
+
+# Fails when a Markdown file is not formatted. It runs Prettier over the real
+# source tree, not the sandbox: in the sandbox every file is a symlink, and
+# Prettier 3 refuses to format symlinks.
+format_test(
+    name = "format_test",
+    size = "small",
+    fix_target = "//tools/format:format",
+    markdown = "//tools/format:prettier",
+    no_sandbox = True,
+    workspace = "//:MODULE.bazel",
+)
+
+vale_test(
+    name = "vale_test",
+    size = "small",
+    srcs = [":markdown"],
+)

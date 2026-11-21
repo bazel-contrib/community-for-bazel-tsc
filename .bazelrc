@@ -1,0 +1,8 @@
+# Show test output when a test fails.
+test --test_output=errors
+
+# Load user-specific settings, if any.
+try-import %workspace%/user.bazelrc
+
+# CI fails if MODULE.bazel.lock is out of date.
+common:ci --lockfile_mode=error

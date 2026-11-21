@@ -1,0 +1,25 @@
+load("@bazel_lib//lib:copy_to_directory.bzl", "copy_to_directory")
+load("@bazel_skylib//rules:native_binary.bzl", "native_binary")
+
+package(default_visibility = ["//:__subpackages__"])
+
+native_binary(
+    name = "vale",
+    src = select(
+        {
+            "@bazel_tools//src/conditions:darwin_arm64": "@vale_macOS_arm64//:vale",
+            "@bazel_tools//src/conditions:darwin_x86_64": "@vale_macOS_64-bit//:vale",
+            "@bazel_tools//src/conditions:linux_aarch64": "@vale_Linux_arm64//:vale",
+            "@bazel_tools//src/conditions:linux_x86_64": "@vale_Linux_64-bit//:vale",
+        },
+    ),
+    out = "vale",
+)
+
+# Vale's styles folder. It holds only the accepted words in
+# vale/config/vocabularies/TSC/accept.txt.
+copy_to_directory(
+    name = "vale_styles",
+    srcs = glob(["vale/**"]),
+    root_paths = ["tools/lint/vale"],
+)

@@ -1,0 +1,10 @@
+Bazel
+bazel-contrib
+Brentley
+Datadog
+Figma
+Glydways
+Grindel
+Meumertzheim
+repo
+Yun
