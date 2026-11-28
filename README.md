@@ -21,7 +21,7 @@ request is the record of the decision.
 
 Markdown is formatted with Prettier and linted with Vale. Both run through Bazel.
 
-To format every Markdown file:
+To format every Markdown file, run this from the repo root:
 
 ```sh
 bazel run //:format

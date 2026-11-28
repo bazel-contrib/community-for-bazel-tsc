@@ -4,5 +4,8 @@ test --test_output=errors
 # Load user-specific settings, if any.
 try-import %workspace%/user.bazelrc
 
+# Opt out of usage reporting by Bazel rule sets.
+common --repo_env=DO_NOT_TRACK=1
+
 # CI fails if MODULE.bazel.lock is out of date.
 common:ci --lockfile_mode=error
