@@ -1,15 +1,6 @@
-load("//tools/lint:linters.bzl", "vale_test")
+load("//tools/lint:linters.bzl", "markdown_vale_test")
 
-# The Markdown files in this package that Vale lints. The tag lets the Vale
-# aspect find them. List files explicitly.
-filegroup(
-    name = "markdown",
-    srcs = ["README.md"],
-    tags = ["markdown"],
-)
-
-vale_test(
+markdown_vale_test(
     name = "vale_test",
-    size = "small",
-    srcs = [":markdown"],
+    srcs = ["README.md"],
 )

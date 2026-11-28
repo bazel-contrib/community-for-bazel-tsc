@@ -1,7 +1,7 @@
 load("@aspect_rules_js//js:defs.bzl", "js_library")
 load("@aspect_rules_lint//format:defs.bzl", "format_test")
 load("@npm//:defs.bzl", "npm_link_all_packages")
-load("//tools/lint:linters.bzl", "vale_test")
+load("//tools/lint:linters.bzl", "markdown_vale_test")
 
 npm_link_all_packages(name = "node_modules")
 
@@ -21,18 +21,14 @@ alias(
     actual = "//tools/format:format",
 )
 
-# The Markdown files in this package that Vale lints. The tag lets the Vale
-# aspect find them. List files explicitly; each package with Markdown files has
-# its own `markdown` and `vale_test` targets.
 # CHARTER.md is a word-for-word copy of a signed legal charter. We cannot
-# reword it, so it is not listed.
-filegroup(
-    name = "markdown",
+# reword it, so Vale does not lint it.
+markdown_vale_test(
+    name = "vale_test",
     srcs = [
         "MEMBERS.md",
         "README.md",
     ],
-    tags = ["markdown"],
 )
 
 # Fails when a Markdown file is not formatted. It runs Prettier over the real
@@ -45,10 +41,4 @@ format_test(
     markdown = "//tools/format:prettier",
     no_sandbox = True,
     workspace = "//:MODULE.bazel",
-)
-
-vale_test(
-    name = "vale_test",
-    size = "small",
-    srcs = [":markdown"],
 )
