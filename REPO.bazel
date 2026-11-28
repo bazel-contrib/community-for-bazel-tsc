@@ -1,4 +1,4 @@
-# Keep Bazel's output symlinks and node_modules out of globs.
+# Keep Bazel's output symlinks and node_modules out of the package tree.
 ignore_directories([
     "bazel-*",
     "node_modules",

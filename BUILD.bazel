@@ -21,15 +21,17 @@ alias(
     actual = "//tools/format:format",
 )
 
-# The Markdown files Vale lints. The tag lets the Vale aspect find them.
+# The Markdown files in this package that Vale lints. The tag lets the Vale
+# aspect find them. List files explicitly; each package with Markdown files has
+# its own `markdown` and `vale_test` targets.
 # CHARTER.md is a word-for-word copy of a signed legal charter. We cannot
-# reword it, so Vale skips it.
+# reword it, so it is not listed.
 filegroup(
     name = "markdown",
-    srcs = glob(
-        ["**/*.md"],
-        exclude = ["CHARTER.md"],
-    ),
+    srcs = [
+        "MEMBERS.md",
+        "README.md",
+    ],
     tags = ["markdown"],
 )
 
