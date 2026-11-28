@@ -27,7 +27,7 @@ To format every Markdown file:
 bazel run //:format
 ```
 
-To check formatting and run Vale, as CI does:
+To run the checks, as CI does:
 
 ```sh
 bazel test //...
