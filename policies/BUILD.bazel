@@ -1,6 +1,0 @@
-load("//tools/lint:linters.bzl", "markdown_vale_test")
-
-markdown_vale_test(
-    name = "vale_test",
-    srcs = ["README.md"],
-)

@@ -17,9 +17,9 @@ Technical Steering Committee (TSC).
 Changes to membership and policies are made by pull request. A merged pull
 request is the record of the decision.
 
-## Formatting and linting
+## Formatting
 
-Markdown is formatted with Prettier and linted with Vale. Both run through Bazel.
+Markdown is formatted with Prettier, run through Bazel.
 
 To format every Markdown file, run this from the repo root:
 
@@ -27,14 +27,11 @@ To format every Markdown file, run this from the repo root:
 bazel run //:format
 ```
 
-To run the checks, as CI does:
+To check the formatting, as CI does:
 
 ```sh
 bazel test //...
 ```
-
-If Vale flags a name or term that is spelled right, add it to
-`tools/lint/vale/config/vocabularies/TSC/accept.txt`.
 
 ## Meeting notes and announcements
 

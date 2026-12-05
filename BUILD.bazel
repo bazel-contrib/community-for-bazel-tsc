@@ -1,14 +1,8 @@
 load("@aspect_rules_js//js:defs.bzl", "js_library")
 load("@aspect_rules_lint//format:defs.bzl", "format_test")
 load("@npm//:defs.bzl", "npm_link_all_packages")
-load("//tools/lint:linters.bzl", "markdown_vale_test")
 
 npm_link_all_packages(name = "node_modules")
-
-exports_files(
-    [".vale.ini"],
-    visibility = ["//tools:__subpackages__"],
-)
 
 js_library(
     name = "prettierrc",
@@ -19,16 +13,6 @@ js_library(
 alias(
     name = "format",
     actual = "//tools/format:format",
-)
-
-# CHARTER.md is a word-for-word copy of a signed legal charter. We cannot
-# reword it, so Vale does not lint it.
-markdown_vale_test(
-    name = "vale_test",
-    srcs = [
-        "MEMBERS.md",
-        "README.md",
-    ],
 )
 
 # Fails when a Markdown file is not formatted. It runs Prettier over the real

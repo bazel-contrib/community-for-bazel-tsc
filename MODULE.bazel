@@ -1,11 +1,9 @@
-"""Formatting and linting for the Community for Bazel TSC docs."""
+"""Markdown formatting for the Community for Bazel TSC docs."""
 
 module(name = "community_for_bazel_tsc")
 
 bazel_dep(name = "aspect_rules_js", version = "3.6.1")
 bazel_dep(name = "aspect_rules_lint", version = "2.9.1")
-bazel_dep(name = "bazel_lib", version = "3.8.0")
-bazel_dep(name = "bazel_skylib", version = "1.9.2")
 
 # Not used directly. rules_lint pulls in rules_buf 0.5.2, whose rules_go is too
 # old to load under Bazel 9. This newer rules_buf brings a rules_go that works.
@@ -27,14 +25,3 @@ pnpm.pnpm(
     pnpm_version_from = "//:package.json",
 )
 use_repo(pnpm, "pnpm")
-
-# Vale binaries for each host platform.
-lint_tools = use_extension("@aspect_rules_lint//lint:extensions.bzl", "tools")
-lint_tools.vale()
-use_repo(
-    lint_tools,
-    "vale_Linux_64-bit",
-    "vale_Linux_arm64",
-    "vale_macOS_64-bit",
-    "vale_macOS_arm64",
-)

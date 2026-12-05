@@ -65,8 +65,7 @@
     "https://bcr.bazel.build/modules/bazel_lib/3.0.0-rc.0/MODULE.bazel": "d6e00979a98ac14ada5e31c8794708b41434d461e7e7ca39b59b765e6d233b18",
     "https://bcr.bazel.build/modules/bazel_lib/3.0.0/MODULE.bazel": "22b70b80ac89ad3f3772526cd9feee2fa412c2b01933fea7ed13238a448d370d",
     "https://bcr.bazel.build/modules/bazel_lib/3.7.0/MODULE.bazel": "d7c10ed67f0f7f1fda179db8f86c22642581bd614882e1a50545fbe069525173",
-    "https://bcr.bazel.build/modules/bazel_lib/3.8.0/MODULE.bazel": "ac892a5b9b1d6b755c915f1e82663cb71ebffb4183d57f95c6507fafc2cac53a",
-    "https://bcr.bazel.build/modules/bazel_lib/3.8.0/source.json": "45eb621b9efa8fbc4c1c9f2ea484fc0e330558a1d8e120b063f7463363adc854",
+    "https://bcr.bazel.build/modules/bazel_lib/3.7.0/source.json": "cdacdbe1a504593475889158a96acf3ec3fb6be5cac2fb7b201ba5c6beacd9d4",
     "https://bcr.bazel.build/modules/bazel_skylib/1.0.3/MODULE.bazel": "bcb0fd896384802d1ad283b4e4eb4d718eebd8cb820b0a2c3a347fb971afd9d8",
     "https://bcr.bazel.build/modules/bazel_skylib/1.1.1/MODULE.bazel": "1add3e7d93ff2e6998f9e118022c84d163917d912f5afafb3058e3d2f1545b5e",
     "https://bcr.bazel.build/modules/bazel_skylib/1.2.0/MODULE.bazel": "44fe84260e454ed94ad326352a698422dbe372b21a1ac9f3eab76eb531223686",
@@ -297,66 +296,9 @@
   },
   "selectedYankedVersions": {},
   "moduleExtensions": {
-    "@@aspect_rules_lint+//lint:extensions.bzl%tools": {
-      "general": {
-        "bzlTransitiveDigest": "Ky1CIQfbdTdpRMBPPsrZkwNIw11eocz61yHPX3csC18=",
-        "usagesDigest": "K1I8GtbQR+gDnuR3sMI5wVYHzdCGRxE7b7qDk5RIm1U=",
-        "recordedInputs": [
-          "REPO_MAPPING:aspect_rules_lint+,aspect_rules_lint aspect_rules_lint+",
-          "REPO_MAPPING:aspect_rules_lint+,aspect_tools_telemetry_report aspect_tools_telemetry++telemetry+aspect_tools_telemetry_report",
-          "REPO_MAPPING:aspect_rules_lint+,bazel_features bazel_features+",
-          "REPO_MAPPING:aspect_rules_lint+,bazel_lib bazel_lib+",
-          "REPO_MAPPING:aspect_rules_lint+,bazel_tools bazel_tools",
-          "REPO_MAPPING:bazel_features+,bazel_features_globals bazel_features++version_extension+bazel_features_globals",
-          "REPO_MAPPING:bazel_features+,bazel_features_version bazel_features++version_extension+bazel_features_version"
-        ],
-        "generatedRepoSpecs": {
-          "vale_Linux_64-bit": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
-            "attributes": {
-              "url": "https://github.com/errata-ai/vale/releases/download/v3.7.0/vale_3.7.0_Linux_64-bit.tar.gz",
-              "sha256": "1fe152f95b38d61be2ec914c5dd816e8733e5bbe78bb6e9827a1214e4b711109",
-              "build_file_content": "exports_files([\"vale\", \"vale.exe\"])"
-            }
-          },
-          "vale_Linux_arm64": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
-            "attributes": {
-              "url": "https://github.com/errata-ai/vale/releases/download/v3.7.0/vale_3.7.0_Linux_arm64.tar.gz",
-              "sha256": "c6e7ad0e66d136afee56fbbb39780b8da375bba6caf97e05fd8e901aa3ab545d",
-              "build_file_content": "exports_files([\"vale\", \"vale.exe\"])"
-            }
-          },
-          "vale_macOS_64-bit": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
-            "attributes": {
-              "url": "https://github.com/errata-ai/vale/releases/download/v3.7.0/vale_3.7.0_macOS_64-bit.tar.gz",
-              "sha256": "286c0785d645c78aabb0dd22e967de0e38910de255f274f0dceccccc2224e164",
-              "build_file_content": "exports_files([\"vale\", \"vale.exe\"])"
-            }
-          },
-          "vale_macOS_arm64": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
-            "attributes": {
-              "url": "https://github.com/errata-ai/vale/releases/download/v3.7.0/vale_3.7.0_macOS_arm64.tar.gz",
-              "sha256": "c0841b6e2ff1a78dbf62848e0d8eddff76f45c3962e39c2e24f1e0594a5db4ec",
-              "build_file_content": "exports_files([\"vale\", \"vale.exe\"])"
-            }
-          },
-          "vale_Windows_64-bit": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
-            "attributes": {
-              "url": "https://github.com/errata-ai/vale/releases/download/v3.7.0/vale_3.7.0_Windows_64-bit.zip",
-              "sha256": "fc8528bf8a7cafec95f4cfafd78562df8f2d7a9906932e8d0f950ad50653be09",
-              "build_file_content": "exports_files([\"vale\", \"vale.exe\"])"
-            }
-          }
-        }
-      }
-    },
     "@@aspect_tools_telemetry+//:extension.bzl%telemetry": {
       "general": {
-        "bzlTransitiveDigest": "6iA/Yd86YrSO7ONJeRylrIxI78equfwMzjrquI3B0go=",
+        "bzlTransitiveDigest": "XVKR7Fz0TpsBTBIjxfUrpsRKdh9a5XZHQEJmfRGJOD8=",
         "usagesDigest": "R2i/GcL9Yp1TqysZvBrvDsWHHkt0vZuJkFPiZg6RgF4=",
         "recordedInputs": [
           "REPO_MAPPING:aspect_tools_telemetry+,bazel_lib bazel_lib+",
