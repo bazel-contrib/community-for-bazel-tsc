@@ -14,8 +14,8 @@ Technical Steering Committee (TSC).
 
 ## How changes are made
 
-Changes to membership and policies are made by pull request. A merged pull
-request is the record of the decision.
+The TSC decides changes to membership and policies by vote. A pull request
+records the decision and is merged after the vote passes.
 
 ## Formatting
 

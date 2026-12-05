@@ -31,8 +31,9 @@ These rules apply to every vote this document calls for.
 - An electronic vote stays open for two weeks. Unless this document says otherwise, it may close
   earlier once the outcome can no longer change.
 - A vote at a meeting concludes at the meeting.
-- A motion needs yes votes from the required share of all members at the time the vote opens.
-  Fractions round up.
+- A motion needs yes votes from the required share of all members at the time the vote opens (for
+  a removal, all members except the one being removed). Fractions round up.
+- Any member may close a vote once it ends, and posts the result.
 - A motion that has not reached its threshold when the vote closes fails.
 - [MEMBERS.md](MEMBERS.md) is updated only after the vote has closed and the motion has passed. The
   update links to the vote or to its published result.
