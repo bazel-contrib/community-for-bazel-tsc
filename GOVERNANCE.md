@@ -27,7 +27,7 @@ These rules apply to every vote this document calls for.
 
 - A vote is held electronically or at a TSC meeting.
 - An electronic vote is cast in the TSC's public Slack channel, `#community-for-bazel-tsc`. A vote
-  on a private matter is cast in a private Slack channel of TSC members.
+  on a private matter is cast in a private Slack channel that includes every TSC member.
 - An electronic vote stays open for two weeks. Unless this document says otherwise, it may close
   earlier once the outcome can no longer change.
 - A vote at a meeting concludes at the meeting.
