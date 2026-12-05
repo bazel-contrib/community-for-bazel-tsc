@@ -1,0 +1,27 @@
+"""Markdown formatting for the Community for Bazel TSC docs."""
+
+module(name = "community_for_bazel_tsc")
+
+bazel_dep(name = "aspect_rules_js", version = "3.6.1")
+bazel_dep(name = "aspect_rules_lint", version = "2.9.1")
+
+# Not used directly. rules_lint pulls in rules_buf 0.5.2, whose rules_go is too
+# old to load under Bazel 9. This newer rules_buf brings a rules_go that works.
+bazel_dep(name = "rules_buf", version = "0.6.1")
+
+# Prettier comes from npm, pinned by pnpm-lock.yaml.
+npm = use_extension("@aspect_rules_js//npm:extensions.bzl", "npm")
+npm.npm_translate_lock(
+    name = "npm",
+    pnpm_lock = "//:pnpm-lock.yaml",
+)
+use_repo(npm, "npm")
+
+# The pnpm version comes from package.json. To update pnpm-lock.yaml, run
+# `bazel run -- @pnpm//:pnpm --dir $PWD install --lockfile-only`.
+pnpm = use_extension("@aspect_rules_js//npm:extensions.bzl", "pnpm")
+pnpm.pnpm(
+    name = "pnpm",
+    pnpm_version_from = "//:package.json",
+)
+use_repo(pnpm, "pnpm")

@@ -17,6 +17,22 @@ Technical Steering Committee (TSC).
 Changes to membership and policies are made by pull request. A merged pull
 request is the record of the decision.
 
+## Formatting
+
+Markdown is formatted with Prettier, run through Bazel.
+
+To format every Markdown file, run this from the repo root:
+
+```sh
+bazel run //:format
+```
+
+To check the formatting, as CI does:
+
+```sh
+bazel test //...
+```
+
 ## Meeting notes and announcements
 
 Meeting notes and announcements are posted in
