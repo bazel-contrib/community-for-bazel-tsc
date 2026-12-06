@@ -6,7 +6,7 @@ One or two sentences describing the group's purpose.
 
 ## Membership
 
-*Who can join? How can they join? Who can read the group's activity?*
+_Who can join? How can they join? Who can read the group's activity?_
 
 Example:
 
@@ -16,16 +16,16 @@ Example:
 
 ## Resources
 
-*Links to essential resources: proposed mailing list, Github repo, key documents, etc.*
+_Links to essential resources: proposed mailing list, Github repo, key documents, etc._
 
 ## Contacts
 
-*Minimum highlight a group leader, and somebody to reach out to for
-administrative purposes*
+_Minimum highlight a group leader, and somebody to reach out to for
+administrative purposes_
 
-* *Project lead: A N Other [@githubhandle](https://github.com/githubhandle) -
-  another at companyname*
-* For administrative questions, contact Sven Tiffe
+- _Project lead: A N Other [@githubhandle](https://github.com/githubhandle) -
+  another at companyname_
+- For administrative questions, contact Sven Tiffe
   [@sventiffe](https://github.com/sventiffe) - stiffe at google
 
 ## Code of Conduct

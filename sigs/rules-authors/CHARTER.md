@@ -43,7 +43,7 @@ Contact the SIG:
 - If you need to reach out privately, email the SIG Leads listed below.
 
 [Meeting notes](https://docs.google.com/document/d/1YGCYAGLzTfqSOgRFVsB8hDz-kEoTgTEKKp9Jd07TJ5c/edit#)
- from prior meetings and upcoming agenda.
+from prior meetings and upcoming agenda.
 
 The GitHub repo containing governance and administration:
 <https://github.com/bazel-contrib/SIG-rules-authors>

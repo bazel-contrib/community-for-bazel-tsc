@@ -9,25 +9,25 @@ Provide evidence that work is already ongoing in this area.
 
 Describe:
 
-* group leader
-* a second for the leader
-* one or more interested parties who will also be in the group -- provide
+- group leader
+- a second for the leader
+- one or more interested parties who will also be in the group -- provide
   evidence of the sustainability of the group
 
 What will be your membership policy?
 
 ## What initial problems will the group tackle?
 
-*List potential goals for the group*
+_List potential goals for the group_
 
 ## What modes of communication do you intend to use?
 
-*A mailing list is a minimum. We recommend regularly scheduled VC calls to focus
-on agenda items. Slack or other chat channels are optional.*
+_A mailing list is a minimum. We recommend regularly scheduled VC calls to focus
+on agenda items. Slack or other chat channels are optional._
 
 ## Launch plan
 
-*Describe how the group will be launched. Example follows*
+_Describe how the group will be launched. Example follows_
 
 ```
 1.  `VC call with initial interested parties to finalize charter and initial group goals`
