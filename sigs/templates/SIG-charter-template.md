@@ -25,8 +25,7 @@ administrative purposes_
 
 - _Project lead: A N Other [@githubhandle](https://github.com/githubhandle) -
   another at companyname_
-- For administrative questions, contact Sven Tiffe
-  [@sventiffe](https://github.com/sventiffe) - stiffe at google
+- For administrative questions, ask the TSC.
 
 ## Code of Conduct
 
