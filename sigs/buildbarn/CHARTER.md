@@ -20,6 +20,7 @@ Meetings are open to anyone interested in Buildbarn and its use with Bazel. Memb
 - [Buildbarn GitHub organization](https://github.com/buildbarn)
 - [Buildbarn storage daemon](https://github.com/buildbarn/bb-storage)
 - [Buildbarn remote execution](https://github.com/buildbarn/bb-remote-execution)
+- [Buildbarn Portal](https://github.com/buildbarn/bb-portal)
 - [Buildbarn deployment examples](https://github.com/buildbarn/bb-deployments)
 - [Buildbarn Slack workspace](https://buildteamworld.slack.com)
 - GitHub Discussions: proposed as the public, archived discussion venue; setup and acceptance as the SIG's mailing-list equivalent to be resolved during PR review.
@@ -27,12 +28,12 @@ Meetings are open to anyone interested in Buildbarn and its use with Bazel. Memb
 ## Contacts
 
 - Administrator: Alex Eagle [@alexeagle](https://github.com/alexeagle) (Figma)
-- Lead: To be identified during PR review.
+- Lead: Benjamin Ingberg (Meroton)
 - Interested participants:
   - Tim Windelschmidt (Langdock)
   - Alex Eagle (Figma)
   - Benjamin Ingberg (Meroton)
-  - Morten Mjelva
+  - Morten Mjelva (Cognite)
   - Apple representative (to be identified)
 
 ## Code of Conduct
