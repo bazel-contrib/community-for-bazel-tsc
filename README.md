@@ -10,6 +10,8 @@ Technical Steering Committee (TSC).
   need a TSC vote. Coming with the membership amendment to the charter.
 - **[MEMBERS.md](MEMBERS.md):** current TSC members. Updated by PR after a
   vote.
+- **[sigs/](sigs/README.md):** the SIG list, charters, and process for starting
+  or closing a SIG.
 - **[policies/](policies/):** other TSC policies, each added by PR.
 
 ## How changes are made
