@@ -38,9 +38,4 @@ bazel test //...
 ## Meeting notes and announcements
 
 Meeting notes and announcements are posted in
-[GitHub Discussions](https://github.com/cgrindel/community-for-bazel-tsc/discussions).
-
-## Future home
-
-We intend to propose moving this repository to the
-[bazel-contrib](https://github.com/bazel-contrib) organization.
+[GitHub Discussions](https://github.com/bazel-contrib/community-for-bazel-tsc/discussions).
