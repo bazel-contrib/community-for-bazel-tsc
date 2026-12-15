@@ -1,0 +1,29 @@
+queue_rules:
+  - name: default
+    merge_method: squash
+    batch_size: 1
+    queue_conditions:
+      - check-success=test
+    merge_conditions:
+      - check-success=test
+
+pull_request_rules:
+  - name: Automatic merge on approval
+    conditions:
+      - check-success=test
+      - "#approved-reviews-by>=1"
+      - "#changes-requested-reviews-by=0"
+      - -draft
+      - -closed
+      - -merged
+      - base=main
+      # A change to a TSC record needs a TSC vote, not just one approval.
+      # A member merges it by hand after the vote passes.
+      - -files~=^(CHARTER|GOVERNANCE|MEMBERS)\.md$
+      - -files~=^policies/
+    actions:
+      queue:
+        name: default
+
+merge_queue:
+  max_parallel_checks: 1
