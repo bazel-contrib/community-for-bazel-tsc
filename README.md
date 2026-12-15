@@ -10,6 +10,8 @@ Technical Steering Committee (TSC).
   the TSC. Proposed; it takes effect with the membership amendment to the
   charter.
 - **[MEMBERS.md](MEMBERS.md):** current TSC members.
+- **[sigs/](sigs/README.md):** the SIG list, charters, and process for starting
+  or closing a SIG.
 - **[policies/](policies/):** other TSC policies, each added by PR.
 
 ## How changes are made
