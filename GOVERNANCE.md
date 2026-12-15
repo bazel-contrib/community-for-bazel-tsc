@@ -9,6 +9,10 @@ document and the charter disagree, the charter governs.
 The members of the TSC are listed in [MEMBERS.md](MEMBERS.md). Every member is a voting member. The
 first members are the eight named in the charter as adopted on June 18, 2024.
 
+A seat starts and ends on the date these rules give, even if [MEMBERS.md](MEMBERS.md) has not been
+updated yet. When a member resigns or leaves because of the employer cap, any member may open the
+pull request that updates it. No vote is needed.
+
 Seats have no term. A seat ends only by resignation, inactivity, the employer cap, or removal, as
 described below.
 
@@ -27,7 +31,8 @@ These rules apply to every vote this document calls for.
 
 - A vote is held electronically or at a TSC meeting.
 - An electronic vote is cast in the TSC's public Slack channel, `#community-for-bazel-tsc`. A vote
-  on a private matter is cast in a private Slack channel that includes every TSC member.
+  on a private matter is cast in a private Slack channel created for that purpose, which includes
+  every TSC member.
 - An electronic vote stays open for two weeks. Unless this document says otherwise, it may close
   earlier once the outcome can no longer change.
 - A vote at a meeting concludes at the meeting.
@@ -61,10 +66,12 @@ this purpose.
 A member whose employer changes updates [MEMBERS.md](MEMBERS.md) promptly.
 
 The cap can be exceeded without a vote, for example when a member changes jobs, when one company
-acquires another, or when the TSC shrinks. When that happens:
+acquires another, or when the TSC shrinks. When that happens, the TSC has 30 days to meet the cap
+again. It can do that by seating new members, by having one or more of the members who share that
+employer leave, or both.
 
-1. The members who share that employer have 30 days to decide among themselves who leaves the TSC.
-2. If they have not decided after 30 days, the most recently seated of them leaves. This repeats
+1. The members who share that employer decide among themselves who leaves, if anyone needs to.
+2. If the cap is still exceeded after 30 days, the most recently seated of them leaves. This repeats
    until the cap is met.
 3. If two or more of them were seated on the same date, the one who leaves is chosen by lot.
 
