@@ -34,7 +34,7 @@ Meetings are open to anyone interested in Buildbarn and its use with Bazel. Memb
   - Alex Eagle (Figma)
   - Benjamin Ingberg (Meroton)
   - Morten Mjelva (Cognite)
-  - Apple representative (to be identified)
+  - Malte Poll (Apple)
 
 ## Code of Conduct
 
