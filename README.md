@@ -6,18 +6,20 @@ Technical Steering Committee (TSC).
 ## What's in this repo
 
 - **[CHARTER.md](CHARTER.md):** the LF Projects technical charter.
-- **GOVERNANCE.md:** membership rules the charter leaves to the TSC. Changes
-  need a TSC vote. Coming with the membership amendment to the charter.
-- **[MEMBERS.md](MEMBERS.md):** current TSC members. Updated by PR after a
-  vote.
+- **[GOVERNANCE.md](GOVERNANCE.md):** membership rules the charter leaves to
+  the TSC. Proposed; it takes effect with the membership amendment to the
+  charter.
+- **[MEMBERS.md](MEMBERS.md):** current TSC members.
 - **[sigs/](sigs/README.md):** the SIG list, charters, and process for starting
   or closing a SIG.
 - **[policies/](policies/):** other TSC policies, each added by PR.
 
 ## How changes are made
 
-Changes to membership and policies are made by pull request. A merged pull
-request is the record of the decision.
+The TSC decides policies and most membership changes by vote. A pull request
+records the decision and is merged after any required vote passes.
+[GOVERNANCE.md](GOVERNANCE.md) lists the membership changes that do not need a
+vote.
 
 ## Formatting
 
